@@ -285,7 +285,7 @@ def discover_zones_cmd(
             print(f"📋 {accelerator_type} zones (from cache):")
             for z in zones:
                 print(f"  {z}")
-            print(f"\nRun with --force to refresh.")
+            print("\nRun with --force to refresh.")
             return
 
     print(f"🔍 Discovering zones offering [bold]{accelerator_type}[/bold]...")
