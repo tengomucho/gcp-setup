@@ -1,3 +1,11 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "typer",
+#     "rich",
+# ]
+# ///
 import getpass
 import json
 import os
@@ -18,7 +26,7 @@ from rich import print
 from rich.console import Console
 from rich.table import Table
 
-CUR_DIR = os.path.dirname(os.path.abspath(__file__))
+CUR_DIR = os.path.dirname(os.path.realpath(__file__))
 CONFIG_DIR = os.path.expanduser("~/.get-tpu")
 CACHE_FILE = os.path.join(CONFIG_DIR, "cache.json")
 CONFIG_FILE = os.path.join(CONFIG_DIR, "config.json")

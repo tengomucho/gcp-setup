@@ -6,17 +6,17 @@
 
 ## How to invoke
 
-Always use the shell wrapper — it handles the venv:
+Run the script directly — it is a uv script that manages its own deps:
 
 ```bash
-./get-tpu.sh <command> [args]
+./get-tpu.py <command> [args]
 ```
 
 Set `VERBOSE=1` to see every `gcloud` command before it runs.
 
 ## Commands
 
-For the available commands and their options, look at the `@app.command` decorators in `get-tpu.py` (or run `./get-tpu.sh --help`). `get-tpu.py` is the source of truth — this file does not list the commands.
+For the available commands and their options, look at the `@app.command` decorators in `get-tpu.py` (or run `./get-tpu.py --help`). `get-tpu.py` is the source of truth — this file does not list the commands.
 
 ## State files
 
@@ -75,7 +75,7 @@ opens a single connection to port 22.
 ## Prerequisites
 
 - `gcloud` CLI authenticated and project set (`gcloud config get-value project`)
-- `uv` (auto-installed by `get-tpu.sh` if missing)
+- `uv` (install it yourself: the script runs via `uv run --script`)
 - GCP project with TPU quota in target zones
 
 ## Supported zones
